@@ -13,6 +13,7 @@ public class Main {
         choix = 12;
         int nb = 3;
 
+        int toto = 12;
 
 
 
