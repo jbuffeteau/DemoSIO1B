@@ -10,6 +10,12 @@ public class Main {
         int choix;
 
 
+        choix = 12;
+        int nb = 3;
+
+
+
+
 
 
     }
